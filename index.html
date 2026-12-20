@@ -5,403 +5,156 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A.P TRUCK | نمایشگاه ماشین سنگین</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Tahoma,Arial,sans-serif;
+background:#080808;color:#fff;line-height:1.9
 }
-
-body {
-  background: #080808;
-  color: #fff;
-  font-family: Tahoma, Arial, sans-serif;
-  line-height: 1.8;
+header{
+background:#080808;border-bottom:1px solid #b89445;
+padding:18px 7%;display:flex;justify-content:space-between;
+align-items:center;flex-wrap:wrap;gap:15px
 }
-
-:root {
-  --gold: #d6a43b;
-  --light-gold: #ffe09a;
-  --black: #080808;
+.logo{font-size:27px;font-weight:bold;color:#d6ad55;letter-spacing:2px}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:14px}
+nav a:hover{color:#d6ad55}
+.hero{
+min-height:570px;display:flex;align-items:center;
+background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.35)),
+url("file_00000000c31482109c24f861cf98281b.png") center/cover no-repeat;
+padding:70px 8%
 }
-
-header {
-  background: #050505;
-  border-bottom: 1px solid var(--gold);
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+.hero-content{max-width:600px}
+.hero h1{font-size:42px;color:#e3bd68;margin-bottom:15px}
+.hero p{font-size:17px;color:#eee;margin-bottom:25px}
+.btn{
+display:inline-block;background:#c9a34e;color:#111;
+padding:12px 27px;border-radius:4px;
+text-decoration:none;font-weight:bold
 }
-
-.logo {
-  color: var(--gold);
-  font-size: 29px;
-  font-weight: bold;
-  letter-spacing: 2px;
+section{padding:65px 8%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{color:#d6ad55;font-size:30px}
+.section-title p{color:#aaa;margin-top:8px}
+.cars{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px
 }
-
-.logo span {
-  display: block;
-  font-size: 11px;
-  color: #ddd;
-  letter-spacing: 1px;
+.car{
+background:#151515;border:1px solid #393020;
+border-radius:10px;overflow:hidden;transition:.3s
 }
-
-nav {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
+.car:hover{transform:translateY(-6px);border-color:#d6ad55}
+.car img{width:100%;height:230px;object-fit:cover;display:block}
+.car-info{padding:20px}
+.car-info h3{color:#e0b95f;font-size:21px;margin-bottom:8px}
+.car-info p{color:#bbb;font-size:14px}
+.about{
+background:#111;border-top:1px solid #302718;
+border-bottom:1px solid #302718;text-align:center
 }
-
-nav a {
-  text-decoration: none;
-  color: white;
-  font-size: 14px;
+.about p{max-width:750px;margin:15px auto;color:#ccc}
+.contact{text-align:center}
+.contact p{color:#ccc;margin:12px}
+footer{
+background:#050505;text-align:center;padding:22px;
+color:#aaa;border-top:1px solid #9d7c3d;font-size:13px
 }
-
-nav a:hover {
-  color: var(--gold);
-}
-
-.hero {
-  min-height: 570px;
-  padding: 75px 8%;
-  display: flex;
-  align-items: center;
-  background:
-  linear-gradient(90deg,rgba(0,0,0,.25),#080808 95%),
-  url("https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1800&q=85")
-  center/cover no-repeat;
-}
-
-.hero-content {
-  max-width: 600px;
-}
-
-.hero h1 {
-  font-size: clamp(35px,6vw,65px);
-  color: var(--gold);
-  line-height: 1.4;
-}
-
-.hero h2 {
-  font-size: 25px;
-  margin: 12px 0;
-}
-
-.hero p {
-  color: #ddd;
-  margin: 15px 0 25px;
-}
-
-.btn {
-  display: inline-block;
-  background: linear-gradient(90deg,#bd8528,#ffe09a);
-  color: #111;
-  padding: 12px 28px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.section {
-  padding: 65px 7%;
-}
-
-.section-title {
-  text-align: center;
-  color: var(--gold);
-  font-size: 30px;
-  margin-bottom: 35px;
-}
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
-  gap: 18px;
-}
-
-.service {
-  background: #151515;
-  border: 1px solid #76571f;
-  border-radius: 12px;
-  text-align: center;
-  padding: 25px 12px;
-}
-
-.service strong {
-  color: var(--gold);
-  font-size: 18px;
-}
-
-.service p {
-  color: #ccc;
-  font-size: 13px;
-  margin-top: 8px;
-}
-
-.catalog {
-  background: #101010;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 23px;
-}
-
-.card {
-  background: #171717;
-  border: 1px solid #a77a27;
-  border-radius: 14px;
-  overflow: hidden;
-  transition: .3s;
-  text-align: center;
-  padding-bottom: 22px;
-}
-
-.card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 5px 25px #9b712c55;
-}
-
-.card img {
-  width: 100%;
-  height: 205px;
-  object-fit: cover;
-}
-
-.card h3 {
-  color: var(--gold);
-  font-size: 21px;
-  margin: 13px 0;
-}
-
-.card p {
-  color: #ddd;
-  font-size: 13px;
-  line-height: 2.2;
-  padding: 0 12px;
-}
-
-.card .btn {
-  margin-top: 15px;
-  padding: 9px 22px;
-  font-size: 13px;
-}
-
-.about {
-  text-align: center;
-  max-width: 850px;
-  margin: auto;
-}
-
-.about p {
-  color: #ccc;
-  line-height: 2.3;
-}
-
-.contact {
-  background: #121212;
-  text-align: center;
-  border-top: 1px solid #8e6827;
-}
-
-.contact p {
-  color: #ddd;
-  margin: 12px 0;
-}
-
-.contact strong {
-  color: var(--gold);
-}
-
-footer {
-  background: #030303;
-  text-align: center;
-  padding: 25px 12px;
-  border-top: 1px solid var(--gold);
-  color: #aaa;
-  font-size: 13px;
-}
-
-footer span {
-  color: var(--gold);
-}
-
-@media(max-width:600px) {
-  header {
-    justify-content: center;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero {
-    min-height: 470px;
-    padding: 55px 7%;
-    background-position: center;
-  }
-
-  .hero h2 {
-    font-size: 21px;
-  }
-
-  .section {
-    padding: 45px 5%;
-  }
-
-  .section-title {
-    font-size: 25px;
-  }
+@media(max-width:600px){
+.hero{min-height:450px;background-position:center}
+.hero h1{font-size:30px}
+header{justify-content:center}
+nav{text-align:center}
+nav a{display:inline-block;margin:5px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">
-    A.P TRUCK
-    <span>TRUCKS FOR A STRONGER TOMORROW</span>
-  </div>
-
-  <nav>
-    <a href="#home">صفحه اصلی</a>
-    <a href="#catalog">محصولات</a>
-    <a href="#about">درباره ما</a>
-    <a href="#contact">تماس با ما</a>
-  </nav>
+<div class="logo">A.P TRUCK</div>
+<nav>
+<a href="#home">صفحه اصلی</a>
+<a href="#cars">خودروها</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">تماس با ما</a>
+</nav>
 </header>
 
-<section class="hero" id="home">
-  <div class="hero-content">
-    <h1>A.P TRUCK</h1>
-    <h2>انتخاب حرفه‌ای برای جاده‌های بزرگ</h2>
-    <p>
-      عرضه و معرفی کشنده‌های لوکس و مدرن
-      از برندهای معتبر اروپایی
-    </p>
-    <a href="#catalog" class="btn">مشاهده کاتالوگ</a>
-  </div>
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>قدرت، کیفیت و اصالت</h1>
+<p>به نمایشگاه تخصصی ماشین‌های سنگین A.P TRUCK خوش آمدید.
+انتخابی مطمئن برای حرفه‌ای‌ها.</p>
+<a href="#cars" class="btn">مشاهده خودروها</a>
+</div>
+</div>
+
+<section id="cars">
+<div class="section-title">
+<h2>خودروهای ویژه ما</h2>
+<p>قدرت و زیبایی در کنار هم</p>
+</div>
+
+<div class="cars">
+
+<div class="car">
+<img src="file_00000000c31482109c24f861cf98281b.png" alt="کشنده مشکی ولوو">
+<div class="car-info">
+<h3>Volvo FH500</h3>
+<p>کشنده مشکی با طراحی قدرتمند و ظاهری خاص.</p>
+</div>
+</div>
+
+<div class="car">
+<img src="file_00000000c31482109c24f861cf98281b.png" alt="ولوو مشکی">
+<div class="car-info">
+<h3>Volvo FH</h3>
+<p>ترکیبی از قدرت، زیبایی و کیفیت.</p>
+</div>
+</div>
+
+<div class="car">
+<img src="file_00000000e0ec8210b7dfc4fba135ff10.png" alt="رنو سفید">
+<div class="car-info">
+<h3>Renault T520 سفید</h3>
+<p>طراحی مدرن با ظاهری شیک و جذاب.</p>
+</div>
+</div>
+
+<div class="car">
+<img src="file_00000000d62c8210b821fa80503f6d17.png" alt="رنو قرمز">
+<div class="car-info">
+<h3>Renault T520 قرمز</h3>
+<p>جلوه‌ای متفاوت و قدرتمند در جاده.</p>
+</div>
+</div>
+
+</div>
 </section>
 
-<section class="section">
-  <h2 class="section-title">چرا A.P TRUCK؟</h2>
-
-  <div class="services">
-    <div class="service">
-      <strong>اصالت کالا</strong>
-      <p>معرفی خودروهای معتبر</p>
-    </div>
-
-    <div class="service">
-      <strong>مشاوره حرفه‌ای</strong>
-      <p>راهنمایی برای انتخاب بهتر</p>
-    </div>
-
-    <div class="service">
-      <strong>تنوع محصولات</strong>
-      <p>برندهای مطرح ماشین سنگین</p>
-    </div>
-
-    <div class="service">
-      <strong>پشتیبانی</strong>
-      <p>پاسخ‌گویی به درخواست مشتریان</p>
-    </div>
-  </div>
+<section class="about" id="about">
+<div class="section-title">
+<h2>درباره A.P TRUCK</h2>
+</div>
+<p>
+A.P TRUCK با هدف معرفی و ارائه خودروهای سنگین،
+تجربه‌ای حرفه‌ای و متفاوت در دنیای ماشین‌های سنگین فراهم می‌کند.
+</p>
 </section>
 
-<section class="section catalog" id="catalog">
-  <h2 class="section-title">کاتالوگ خودروها</h2>
-
-  <div class="products">
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=85" alt="Volvo FH500">
-      <h3>VOLVO FH500</h3>
-      <p>
-        قدرت موتور: 500 اسب بخار<br>
-        گیربکس: I-Shift<br>
-        استاندارد آلایندگی: استعلام شود
-      </p>
-      <a href="#contact" class="btn">استعلام قیمت</a>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=85" alt="Volvo FH540">
-      <h3>VOLVO FH540</h3>
-      <p>
-        قدرت موتور: 540 اسب بخار<br>
-        گیربکس: I-Shift<br>
-        مشخصات کامل: استعلام شود
-      </p>
-      <a href="#contact" class="btn">استعلام قیمت</a>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=800&q=85" alt="Renault T">
-      <h3>RENAULT T</h3>
-      <p>
-        کشنده رنو سری T<br>
-        طراحی حرفه‌ای و مدرن<br>
-        مشخصات کامل: استعلام شود
-      </p>
-      <a href="#contact" class="btn">استعلام قیمت</a>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=85" alt="Renault T High">
-      <h3>RENAULT T HIGH</h3>
-      <p>
-        کشنده رنو با کابین سقف بلند<br>
-        طراحی لوکس و کاربردی<br>
-        مشخصات کامل: استعلام شود
-      </p>
-      <a href="#contact" class="btn">استعلام قیمت</a>
-    </div>
-
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="about">
-    <h2 class="section-title">درباره A.P TRUCK</h2>
-    <p>
-      A.P TRUCK با هدف معرفی و عرضه خودروهای سنگین،
-      همراه شما در انتخاب کشنده‌های باکیفیت و مدرن است.
-      ما تلاش می‌کنیم تجربه‌ای حرفه‌ای از خرید و مشاوره
-      ماشین‌های سنگین برای مشتریان فراهم کنیم.
-    </p>
-  </div>
-</section>
-
-<section class="section contact" id="contact">
-  <h2 class="section-title">ارتباط با ما</h2>
-
-  <p>
-    <strong>شماره تماس:</strong>
-    شماره تماس نمایشگاه به‌زودی
-  </p>
-
-  <p>
-    <strong>آدرس:</strong>
-    آدرس نمایشگاه به‌زودی
-  </p>
-
-  <p>برای دریافت اطلاعات محصولات و استعلام قیمت با ما در ارتباط باشید.</p>
+<section class="contact" id="contact">
+<div class="section-title">
+<h2>ارتباط با ما</h2>
+</div>
+<p>برای دریافت اطلاعات بیشتر درباره خودروها با ما در ارتباط باشید.</p>
+<p>شماره تماس: به‌زودی اعلام می‌شود</p>
 </section>
 
 <footer>
-  <p><span>A.P TRUCK</span> | انتخاب حرفه‌ای برای جاده‌های بزرگ</p>
-  <p>تمامی حقوق متعلق به A.P TRUCK است.</p>
+© A.P TRUCK - تمامی حقوق محفوظ است.
 </footer>
 
 </body>
